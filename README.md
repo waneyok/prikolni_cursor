@@ -1,0 +1,2 @@
+# prikolni_cursor
+da
